@@ -1,0 +1,10 @@
+{
+  "project": "Disney Open Source Program Office",
+  "variant": "agent",
+  "upstream_repo": "https://github.com/disney/disney.github.io",
+  "upstream_commit": "193dd71eada02b0a80ef2cc59f21156789a5bcbf",
+  "documentation_version": "Next.js 15.5.x snapshot",
+  "kind": "Next.js / React / Octokit application",
+  "licences": "No upstream redistribution licence; experiment tooling Apache-2.0 only",
+  "experiment": "Operation Imagineering (unofficial Nift Labs experiment)"
+}

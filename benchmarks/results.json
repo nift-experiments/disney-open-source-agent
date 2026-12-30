@@ -1,0 +1,125 @@
+{
+  "project": "disney",
+  "variant": "agent",
+  "campaign": "Round 2",
+  "host": "g6-dedicated-4 4vCPU/8GiB us-sea",
+  "results": {
+    "cold_source_to_site_seconds": {
+      "n": 5,
+      "median": 0.0726,
+      "min": 0.0707,
+      "max": 0.0732,
+      "samples": [
+        0.0707,
+        0.0724,
+        0.0726,
+        0.0727,
+        0.0732
+      ]
+    },
+    "prepared_input_full_seconds": {
+      "n": 5,
+      "median": 0.0695,
+      "min": 0.0666,
+      "max": 0.0704,
+      "samples": [
+        0.0666,
+        0.0686,
+        0.0695,
+        0.0699,
+        0.0704
+      ]
+    },
+    "settled_no_change_seconds": {
+      "n": 10,
+      "median": 0.053,
+      "min": 0.0507,
+      "max": 0.0541,
+      "samples": [
+        0.0507,
+        0.0511,
+        0.0513,
+        0.0526,
+        0.0529,
+        0.0531,
+        0.0531,
+        0.0533,
+        0.0541,
+        0.0541
+      ]
+    },
+    "settled_no_change_rebuilt": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ordinary_doc_edit_seconds": {
+      "n": 5,
+      "median": 0.0555,
+      "min": 0.0531,
+      "max": 0.0558,
+      "samples": [
+        0.0531,
+        0.0543,
+        0.0555,
+        0.0555,
+        0.0558
+      ]
+    },
+    "ordinary_doc_edit_rebuilt": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "metadata_add_seconds": {
+      "n": 5,
+      "median": 0.0725,
+      "min": 0.0705,
+      "max": 0.0776,
+      "samples": [
+        0.0705,
+        0.0724,
+        0.0725,
+        0.0735,
+        0.0776
+      ]
+    },
+    "metadata_add_rebuilt": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "template_edit_seconds": {
+      "n": 5,
+      "median": 0.0694,
+      "min": 0.0682,
+      "max": 0.0709,
+      "samples": [
+        0.0682,
+        0.0687,
+        0.0694,
+        0.0704,
+        0.0709
+      ]
+    },
+    "template_edit_rebuilt": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ]
+  },
+  "round1_reference": "see evidence/round2 and report historical sections"
+}
