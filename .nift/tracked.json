@@ -1,0 +1,7 @@
+{
+  "tracked": [
+    {"name": "index", "title": "Disney Open Source Program Office", "template": "templates/template.html"},
+    {"name": "policies", "title": "Open Source Policies", "template": "templates/template.html"},
+    {"name": "404", "title": "Not Found", "template": "templates/template.html"}
+  ]
+}

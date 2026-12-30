@@ -1,0 +1,25 @@
+$[mp := "generated/meta/" + page.name + ".json"]$[d := inject(mp)]<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$[html_escape(d.title)]</title>
+<meta name="description" content="$[attr_escape(d.description)]">
+<meta name="keywords" content="Disney, Open Source, OSS, GitHub, Contributions">
+<meta name="generator" content="Nift">
+<link rel="canonical" href="$[attr_escape(d.canonical)]">
+<meta property="og:title" content="$[html_escape(d.title)]">
+<meta property="og:description" content="$[attr_escape(d.description)]">
+<link rel="stylesheet" href="@path('public/assets/site.css')">
+<script>(()=>{try{const t=localStorage.getItem('theme');const d=window.matchMedia('(prefers-color-scheme: dark)').matches;if(t==='dark'||(!t&&d))document.documentElement.classList.add('dark')}catch(e){}})()</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+@input('templates/header.html')
+<main id="main" class="page-main">
+@content
+</main>
+@input('templates/footer.html')
+<script src="@path('public/assets/site.js')" defer></script>
+</body>
+</html>
