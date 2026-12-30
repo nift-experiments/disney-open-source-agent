@@ -1,0 +1,9 @@
+{
+  "name": "disney-open-source-agent",
+  "private": true,
+  "description": "Agent-optimised Nift migration of the Disney Open Source Program Office site (experiment)",
+  "scripts": {
+    "data": "node scripts/prepare.mjs",
+    "build": "npm run data && nift build --all"
+  }
+}

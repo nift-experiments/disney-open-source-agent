@@ -1,0 +1,355 @@
+{
+  "project": "disney",
+  "host": "g6-dedicated-4 4vCPU/8GiB us-sea",
+  "date": "2026-12-30T08:12:00Z",
+  "upstream": {
+    "cold": {
+      "n": 3,
+      "median": 22.9654,
+      "min": 22.8539,
+      "max": 22.9805,
+      "samples": [
+        22.8539,
+        22.9654,
+        22.9805
+      ]
+    },
+    "warm_nochange": {
+      "n": 3,
+      "median": 18.419,
+      "min": 18.2346,
+      "max": 18.5917,
+      "samples": [
+        18.2346,
+        18.419,
+        18.5917
+      ]
+    },
+    "output": {
+      "files": 30,
+      "bytes": 1033117,
+      "html_pages": 3,
+      "js_bytes": 774755,
+      "js_files": 19,
+      "css_bytes": 17239,
+      "top_js": [
+        [
+          "_next/static/chunks/255-9c0c72a5d4870e58.js",
+          173917
+        ],
+        [
+          "_next/static/chunks/4bd1b696-c023c6e3521b1417.js",
+          173019
+        ],
+        [
+          "_next/static/chunks/framework-a6e0b7e30f98059a.js",
+          139834
+        ],
+        [
+          "_next/static/chunks/main-2303e30673f549e5.js",
+          126253
+        ],
+        [
+          "_next/static/chunks/polyfills-42372ed130431b0a.js",
+          112594
+        ],
+        [
+          "_next/static/chunks/239-3f0a32b3134b0ec6.js",
+          14284
+        ],
+        [
+          "_next/static/chunks/app/page-1ff0c9eee1eeb18e.js",
+          11181
+        ],
+        [
+          "_next/static/chunks/app/layout-989814a14432904a.js",
+          9464
+        ],
+        [
+          "_next/static/chunks/619-ba102abea3e3d0e4.js",
+          8537
+        ],
+        [
+          "_next/static/chunks/webpack-74c939c87fa0092a.js",
+          3404
+        ]
+      ]
+    },
+    "policy_edit": {
+      "n": 3,
+      "median": 19.186,
+      "min": 19.0716,
+      "max": 19.5895,
+      "samples": [
+        19.0716,
+        19.186,
+        19.5895
+      ]
+    },
+    "initial_js": {
+      "initial_js_bytes": 506957,
+      "scripts": [
+        [
+          "/_next/static/chunks/4bd1b696-c023c6e3521b1417.js",
+          173019
+        ],
+        [
+          "/_next/static/chunks/255-9c0c72a5d4870e58.js",
+          173917
+        ],
+        [
+          "/_next/static/chunks/main-app-f6c84b84b0e8a472.js",
+          557
+        ],
+        [
+          "/_next/static/chunks/619-ba102abea3e3d0e4.js",
+          8537
+        ],
+        [
+          "/_next/static/chunks/app/layout-989814a14432904a.js",
+          9464
+        ],
+        [
+          "/_next/static/chunks/239-3f0a32b3134b0ec6.js",
+          14284
+        ],
+        [
+          "/_next/static/chunks/app/page-1ff0c9eee1eeb18e.js",
+          11181
+        ],
+        [
+          "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          112594
+        ],
+        [
+          "/_next/static/chunks/webpack-74c939c87fa0092a.js",
+          3404
+        ]
+      ]
+    }
+  },
+  "faithful": {
+    "cold": {
+      "n": 5,
+      "median": 1.8717,
+      "min": 1.7643,
+      "max": 1.8905,
+      "samples": [
+        1.7643,
+        1.8402,
+        1.8717,
+        1.8749,
+        1.8905
+      ]
+    },
+    "warm_nochange": {
+      "n": 5,
+      "median": 1.8459,
+      "min": 1.8192,
+      "max": 1.8567,
+      "samples": [
+        1.8192,
+        1.8355,
+        1.8459,
+        1.8467,
+        1.8567
+      ]
+    },
+    "output": {
+      "files": 7,
+      "bytes": 367337,
+      "html_pages": 3,
+      "js_bytes": 164035,
+      "js_files": 1,
+      "css_bytes": 16909,
+      "top_js": [
+        [
+          "assets/app.js",
+          164035
+        ]
+      ]
+    },
+    "nift_nochange": {
+      "n": 5,
+      "median": 0.0066,
+      "min": 0.0062,
+      "max": 0.0078,
+      "samples": [
+        0.0062,
+        0.0064,
+        0.0066,
+        0.0071,
+        0.0078
+      ]
+    },
+    "policy_edit": {
+      "n": 2,
+      "median": 1.8527,
+      "min": 1.8295,
+      "max": 1.876,
+      "samples": [
+        1.8295,
+        1.876
+      ]
+    },
+    "template_edit": {
+      "n": 3,
+      "median": 1.802,
+      "min": 1.7857,
+      "max": 1.8048,
+      "samples": [
+        1.7857,
+        1.802,
+        1.8048
+      ]
+    },
+    "metadata_edit": {
+      "n": 2,
+      "median": 1.7919,
+      "min": 1.7781,
+      "max": 1.8058,
+      "samples": [
+        1.7781,
+        1.8058
+      ]
+    },
+    "targeted_policies": {
+      "n": 5,
+      "median": 0.0059,
+      "min": 0.0056,
+      "max": 0.0065,
+      "samples": [
+        0.0056,
+        0.0056,
+        0.0059,
+        0.0063,
+        0.0065
+      ]
+    },
+    "initial_js": {
+      "initial_js_bytes": 164035,
+      "scripts": [
+        [
+          "assets/app.js",
+          164035
+        ]
+      ]
+    }
+  },
+  "agent": {
+    "cold": {
+      "n": 5,
+      "median": 0.33,
+      "min": 0.3266,
+      "max": 0.3335,
+      "samples": [
+        0.3266,
+        0.3272,
+        0.33,
+        0.3302,
+        0.3335
+      ]
+    },
+    "warm_nochange": {
+      "n": 5,
+      "median": 0.3284,
+      "min": 0.3206,
+      "max": 0.3323,
+      "samples": [
+        0.3206,
+        0.3254,
+        0.3284,
+        0.3285,
+        0.3323
+      ]
+    },
+    "output": {
+      "files": 7,
+      "bytes": 284528,
+      "html_pages": 3,
+      "js_bytes": 3250,
+      "js_files": 1,
+      "css_bytes": 7798,
+      "top_js": [
+        [
+          "assets/site.js",
+          3250
+        ]
+      ]
+    },
+    "policy_edit": {
+      "n": 5,
+      "median": 0.3329,
+      "min": 0.3219,
+      "max": 0.3341,
+      "samples": [
+        0.3219,
+        0.3253,
+        0.3329,
+        0.3334,
+        0.3341
+      ]
+    },
+    "template_edit": {
+      "n": 5,
+      "median": 0.3271,
+      "min": 0.3145,
+      "max": 0.3291,
+      "samples": [
+        0.3145,
+        0.3177,
+        0.3271,
+        0.3289,
+        0.3291
+      ]
+    },
+    "navigation_edit": {
+      "n": 5,
+      "median": 0.3298,
+      "min": 0.3096,
+      "max": 0.3366,
+      "samples": [
+        0.3096,
+        0.3289,
+        0.3298,
+        0.3344,
+        0.3366
+      ]
+    },
+    "metadata_edit": {
+      "n": 5,
+      "median": 0.3194,
+      "min": 0.3187,
+      "max": 0.3302,
+      "samples": [
+        0.3187,
+        0.3189,
+        0.3194,
+        0.3263,
+        0.3302
+      ]
+    },
+    "targeted_policies": {
+      "n": 5,
+      "median": 0.0072,
+      "min": 0.0066,
+      "max": 0.0084,
+      "samples": [
+        0.0066,
+        0.007,
+        0.0072,
+        0.0074,
+        0.0084
+      ]
+    },
+    "initial_js": {
+      "initial_js_bytes": 3250,
+      "scripts": [
+        [
+          "assets/site.js",
+          3250
+        ]
+      ]
+    }
+  }
+}

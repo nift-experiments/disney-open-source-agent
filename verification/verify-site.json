@@ -1,0 +1,30 @@
+{
+  "project": "disney",
+  "variant": "agent",
+  "stats": {
+    "expected_routes": 3,
+    "produced_routes": 3,
+    "missing_routes": 0,
+    "extra_routes": 0,
+    "repository_cards": 98,
+    "repositories_expected": 98,
+    "emitted_js_bytes": 3250,
+    "emitted_css_bytes": 7798,
+    "js_files": [
+      "assets/site.js"
+    ],
+    "link_audit": {
+      "links_checked": 21,
+      "anchors_checked": 0,
+      "missing_targets": 0,
+      "issues_count": 0,
+      "issues_sample": []
+    },
+    "search_mode": "client-side repository filter (no static search index)",
+    "issues_count": 0,
+    "issues_sample": [],
+    "seconds": 0.186
+  },
+  "issues_count": 0,
+  "issues": []
+}
