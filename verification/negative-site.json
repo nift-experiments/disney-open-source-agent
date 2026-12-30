@@ -1,0 +1,76 @@
+{
+  "project": "disney",
+  "variant": "agent",
+  "clean_issues_before": 0,
+  "negative_controls": [
+    {
+      "control": "broken_internal_link",
+      "detected": true,
+      "issues_count": 1,
+      "issue_types": [
+        "missing_link_target"
+      ],
+      "sample": [
+        {
+          "type": "missing_link_target",
+          "page": "policies.html",
+          "href": "__definitely_missing_page__.html"
+        }
+      ]
+    },
+    {
+      "control": "broken_anchor",
+      "detected": true,
+      "issues_count": 1,
+      "issue_types": [
+        "missing_anchor"
+      ],
+      "sample": [
+        {
+          "type": "missing_anchor",
+          "page": "policies.html",
+          "href": "index.html#__missing_anchor__"
+        }
+      ]
+    },
+    {
+      "control": "missing_page",
+      "detected": true,
+      "issues_count": 1,
+      "issue_types": [
+        "missing_anchor"
+      ],
+      "sample": [
+        {
+          "type": "missing_anchor",
+          "page": "policies.html",
+          "href": "index.html#__missing_anchor__"
+        }
+      ]
+    },
+    {
+      "control": "missing_repository_card",
+      "detected": true,
+      "issues_count": 2,
+      "issue_types": [
+        "repo_count_mismatch",
+        "repo_names_mismatch"
+      ],
+      "sample": [
+        {
+          "type": "repo_count_mismatch",
+          "expected": 98,
+          "got": 97
+        },
+        {
+          "type": "repo_names_mismatch",
+          "missing": [
+            "roku-dev-cli"
+          ],
+          "extra": []
+        }
+      ]
+    }
+  ],
+  "clean_after": true
+}
