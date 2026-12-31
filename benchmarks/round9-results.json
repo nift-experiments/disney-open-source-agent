@@ -1,26 +1,11 @@
 {
   "publish_seconds": 0.067,
   "html_total": 3,
+  "site_issues": 0,
   "certification": {
     "publish_seconds": 0.067,
     "rc": 0,
     "html_total": 3,
-    "publish_json": {
-      "ok": true,
-      "prep_seconds": 0.0035,
-      "prep_changed": [
-        "repositories.render.json",
-        "meta/index.json",
-        "meta/policies.json",
-        "meta/404.json"
-      ],
-      "nift_output": [
-        "\ud83d\udce6 3 files rebuilt successfully",
-        "time taken: 0.017519 seconds"
-      ],
-      "rebuilt": 3,
-      "seconds": 0.0239
-    },
     "site_issues": 0
   },
   "task_cache": {
