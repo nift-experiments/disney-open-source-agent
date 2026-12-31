@@ -8,5 +8,35 @@
     "build-threads": 4,
     "incremental-mode": "hybrid",
     "minify-exts": []
+  },
+  "tasks": {
+    "publish": {
+      "command": "/data/venvs/usd/bin/python scripts/publish.py --nift /root/nift425/nift",
+      "inputs": [
+        "scripts/*.py",
+        "scripts/*.mjs",
+        "templates/**",
+        "content/**",
+        "data/**",
+        "assets-src/**",
+        "verification/task-cache-schema.json"
+      ],
+      "outputs": [
+        "public/**",
+        "generated/**"
+      ],
+      "cache": true,
+      "toolchain": [
+        "/data/venvs/usd/bin/python --version"
+      ],
+      "resources": {
+        "cpu": 2,
+        "memoryMb": 1024
+      },
+      "description": "Agent-optimised Disney OSPO publication.",
+      "env": {
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    }
   }
 }
